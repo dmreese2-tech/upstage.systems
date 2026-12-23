@@ -61,9 +61,9 @@
       .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (res) {
         if (res.ok && res.j && res.j.success) {
-          say('Thanks, your message was sent. Douglas will get back to you soon.', 'ok');
-          form.reset();
-          openedAt = Date.now();
+          say('Thanks, your message was sent.', 'ok');
+          window.location.href = 'thanks.html';
+          return;
         } else {
           say('Sorry, the message did not go through. Please try again in a minute.', 'err');
         }
