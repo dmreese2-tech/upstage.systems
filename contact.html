@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact · Douglas Reese</title>
+<meta name="description" content="Download Douglas Reese's resume or send him a message about set design, construction and technical direction.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<style>html{scroll-behavior:smooth;background:#0B0E11}img{max-width:100%}
+body{margin:0}
+a{color:#00A8E8}a:hover{color:#EDEFF2}
+.eyebrow{font-family:'Oswald','Arial Narrow',sans-serif;text-transform:uppercase;font-size:12px;line-height:16px;font-weight:500;letter-spacing:.12em;color:#8A94A3}
+.h{font-family:'Oswald','Arial Narrow',sans-serif;text-transform:uppercase;font-weight:600;letter-spacing:.02em}
+.panel{background:#181D24;border:1px solid #2A323C;border-radius:4px;padding:24px}
+.btn{font-family:'Oswald','Arial Narrow',sans-serif;text-transform:uppercase;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:4px;background:#E8A33D;color:#0B0E11;font-size:12px;font-weight:500;letter-spacing:.12em;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#F2B85C;color:#0B0E11}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.btn.ghost{background:transparent;color:#EDEFF2;border:1px solid #3C4A58}
+.btn.ghost:hover{border-color:#E8A33D;color:#E8A33D}
+.cf label{display:block;font-family:'Oswald','Arial Narrow',sans-serif;text-transform:uppercase;font-size:12px;line-height:16px;font-weight:500;letter-spacing:.12em;color:#8A94A3;margin-bottom:6px}
+.cf input[type=text],.cf input[type=email],.cf select,.cf textarea{box-sizing:border-box;width:100%;background:#0B0E11;color:#EDEFF2;border:1px solid #2A323C;border-radius:4px;padding:10px 12px;font:inherit;font-size:16px;line-height:24px}
+.cf input:focus,.cf select:focus,.cf textarea:focus{outline:2px solid #00A8E8;outline-offset:1px;border-color:#00A8E8}
+.cf textarea{min-height:160px;resize:vertical}
+.cf .row{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}
+.cf .field{margin-bottom:16px}
+.hp{position:absolute!important;left:-10000px!important;width:1px;height:1px;overflow:hidden}
+.status{margin:16px 0 0;font-size:14px;line-height:20px;min-height:20px}
+.status.ok{color:#5CC489}.status.err{color:#F07167}
+.fine{font-size:13px;line-height:20px;color:#8A94A3;margin:16px 0 0}
+</style>
+<link rel="stylesheet" href="assets/chrome.css">
+</head>
+<body>
+<div style="background:#0B0E11;color:#EDEFF2;font-family:'Inter',system-ui,sans-serif;font-size:16px;line-height:24px">
+<header class="uc-header"><div class="uc-wrap"><a class="uc-logo" href="./" aria-label="Upstage Systems home"><img src="img/lockup.svg" alt="Upstage Systems" width="180" height="51"></a><nav class="uc-nav" aria-label="Main"><a href="./#recent">Recent</a><a href="./#earlier">Earlier</a><a href="contact.html#resume">Resume</a><a href="contact.html" aria-current="page">Contact</a><a href="https://apps.upstage.systems/">Apps</a></nav></div></header>
+<main style="padding-top:48px">
+<div style="max-width:1152px;margin:0 auto;padding:0 24px;display:flex;flex-direction:column;gap:32px">
+<div>
+<div class="eyebrow">Get in touch</div>
+<h1 class="h" style="margin:8px 0 0;font-size:48px;line-height:56px">Contact</h1>
+<p style="margin:12px 0 0;font-size:18px;line-height:28px;color:#8A94A3;max-width:60ch">Planning a show and need set design, construction or technical direction? Download the resume or send a message below.</p>
+</div>
+
+<section id="resume" class="panel" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<div>
+<div class="eyebrow">Resume</div>
+<div class="h" style="font-size:24px;line-height:32px;margin-top:4px">Douglas Reese</div>
+<div style="font-size:14px;line-height:20px;color:#8A94A3">Set designer · Construction manager · Technical director · PDF, 1 page</div>
+</div>
+<a class="btn" href="files/Douglas-Reese-Resume.pdf" download="Douglas Reese Resume.pdf">Download resume</a>
+</section>
+
+<section id="message" class="panel">
+<div class="eyebrow">Message</div>
+<h2 class="h" style="margin:4px 0 16px;font-size:28px;line-height:36px">Send a message</h2>
+<!-- Messages are delivered by Web3Forms. The access key below is public by design and is not an email address. -->
+<form id="contact-form" class="cf" action="https://api.web3forms.com/submit" method="POST" data-access-key="WEB3FORMS_ACCESS_KEY" novalidate>
+<input type="hidden" name="subject" value="New message from upstage.systems">
+<input type="hidden" name="from_name" value="upstage.systems contact form">
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="hp" aria-hidden="true"><label for="cf-website">Leave this empty</label><input type="text" id="cf-website" name="website" tabindex="-1" autocomplete="off"></div>
+<div class="row">
+<div class="field"><label for="cf-name">Name</label><input type="text" id="cf-name" name="name" required maxlength="100" autocomplete="name"></div>
+<div class="field"><label for="cf-email">Email</label><input type="email" id="cf-email" name="email" required maxlength="200" autocomplete="email"></div>
+</div>
+<div class="row">
+<div class="field"><label for="cf-org">Organization or show (optional)</label><input type="text" id="cf-org" name="organization" maxlength="150" autocomplete="organization"></div>
+<div class="field"><label for="cf-topic">What it's about</label><select id="cf-topic" name="topic"><option>Set design or construction</option><option>Technical direction</option><option>Lighting, sound or projections</option><option>Upstage Systems tools</option><option>Something else</option></select></div>
+</div>
+<div class="field"><label for="cf-message">Message</label><textarea id="cf-message" name="message" required minlength="10" maxlength="5000"></textarea></div>
+<div class="h-captcha" data-captcha="true" data-theme="dark"></div>
+<div style="margin-top:16px"><button class="btn" type="submit" id="cf-send">Send message</button></div>
+<p class="status" id="cf-status" role="status" aria-live="polite"></p>
+<p class="fine">Your message goes to Douglas through the Web3Forms service and is used only to reply to you.</p>
+</form>
+</section>
+</div>
+</main>
+<footer class="uc-footer" id="contact"><div class="uc-wrap"><img src="img/mark.svg" alt=""><div class="uc-name">Douglas Reese</div></div></footer>
+</div>
+<script src="https://web3forms.com/client/script.js" async defer></script>
+<script src="assets/contact.js" defer></script>
+</body>
+</html>
